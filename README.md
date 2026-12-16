@@ -1,4 +1,4 @@
-##vk-music-rpc
+## vk-music-rpc
 
 <img width="279" height="118" alt="изображение" src="https://github.com/user-attachments/assets/a424a644-c4d1-47ca-8c70-2d76ad8a96ba" />
 
