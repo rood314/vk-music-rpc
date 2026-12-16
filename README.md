@@ -11,4 +11,4 @@ discord rpc для вк музыки играющей в браузере чер
 
 - Python 3.8+
 - pypresence
-- playerct
+- playerctl
